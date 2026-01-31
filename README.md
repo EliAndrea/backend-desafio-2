@@ -1,4 +1,4 @@
-# Basic Express + TypeScript Starter
+# Backend Desafío 2
 
 Este proyecto configura una API mínima con Express y TypeScript.
 
@@ -15,7 +15,7 @@ npm install
 
 ## Comandos útiles
 
-- `npm run dev`: ejecuta el servidor en modo desarrollo con recarga en caliente.
+- `npm run dev`: ejecuta el servidor en modo desarrollo.
 - `npm run build`: compila TypeScript y genera la salida en `dist/`.
 - `npm start`: ejecuta el código compilado desde `dist/`.
 
